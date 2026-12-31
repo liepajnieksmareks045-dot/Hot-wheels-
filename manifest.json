@@ -1,0 +1,11 @@
+{
+  "name": "Hot Wheels Garage",
+  "short_name": "HW Garage",
+  "description": "Mana Hot Wheels kolekcija",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#202020"
+}
