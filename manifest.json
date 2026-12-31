@@ -1,11 +1,23 @@
+
 {
+  "id": "/Hot-wheels/",
   "name": "Hot Wheels Garage",
-  "short_name": "HW Garage",
+  "short_name": "Hot Wheels",
   "description": "Mana Hot Wheels kolekcija",
-  "start_url": "./",
-  "scope": "./",
+  "lang": "lv",
+  "dir": "ltr",
+  "start_url": "/Hot-wheels/",
+  "scope": "/Hot-wheels/",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#ffffff",
-  "theme_color": "#202020"
+  "orientation": "any",
+  "background_color": "#151515",
+  "theme_color": "#e60012",
+  "icons": [
+    {
+      "src": "https://liepajnieksmareks045-dot.github.io/Hot-wheels/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
 }
